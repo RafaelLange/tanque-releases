@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "Tanque-0.3.apk",
-  "sha256": "841dcda5dcf035a466649fb4e70fedb94986290e4e835ea02a6caaf63bb1a580",
-  "notes": "Atualização automática do app."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "Tanque-0.4.apk",
+  "sha256": "edabf7e9f7d0e9c21c7f65a6603b98ca18c7bfab79a6cf7111e4aec55dc2440f",
+  "notes": "Avisos de autonomia durante a viagem, mais frequentes perto do fim do tanque."
 }
